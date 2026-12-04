@@ -1,0 +1,29 @@
+
+    /* Heading color change*/
+            h1{
+                color:white;
+                background-color: teal;
+            }
+            /* Pharagraph color change */
+            p {
+                color:rgb(179, 6, 40);
+            }
+            body{
+                background-color:rgb(178, 178, 8);
+            }
+            /* class assigned pharagraph color change */
+            .lead {
+                color: #0f766e;
+            }
+            .me {
+                color:red;
+            }
+            .uni {
+                color: greenyellow;
+            }
+            .hobby {
+                color:blueviolet;
+            }
+            #topic{
+                background-color: #0f766e;
+                color:#fff8e7;}

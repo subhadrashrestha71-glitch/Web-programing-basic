@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Coffee and Tea with order Buttons</title>
+        <style>
+            .container {
+                display: flex;
+                gap: 20px;
+                font-family: Arial, sana-serif;
+            }
+            .drink-card {
+                background-color:#f4efe6;
+                border:2px solid #8b5a2b;
+                border-radius: 10px;
+                text-align:center;
+                width:220px;
+
+                /*Card Padding: Keeps space between the borderand everything inside*/
+                padding: 25px;
+            }
+            .drink-card img {
+                width: 100%;
+                height: 160px;
+                object-fit: cover;
+                border-radius: 6px;
+            }
+            .drink-card h3 {
+                margin: 1px 0;
+                color: #4a2c11;
+            }
+            /* Button Styling with Padding*/
+            .order-btn {
+                background-color:#8b5a2b;
+                color:white;
+                border:none;
+                border-radius:5px;
+                font-size:16px;
+                cursor:pointer;
+                /* Button Padding: 1px top/bottom, 24px left/right*/
+                padding: 10px 24px;
+            }
+            .order-btn:hover {
+                background-color: #6b4423;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <!-- Coffee Cup Card-->
+             <div class="drink-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlw3hupOgmIKGDvig7uEzrr8pw7EbvKl5tnDxWEK2-0A&s=10">
+                <h3> Hot Coffee</h3>
+                <button class="order-btn">Order Now</button>
+             </div>
+             <!--Tea Cup Card-->
+             <div class="drink-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVCgHwYjqKwjIoJey_7f6Oc6PfDeW2haWmO51iv4SOiQ&s=10">
+                <h3> Milk Tea</h3>
+                <button class="order-btn">Order Now</button>
+             </div>
+        </div>
+    </body>
+</html>
